@@ -1,0 +1,57 @@
+{
+  "scenario_id": "DEMO-PILOT-HOLD",
+  "scope": "Fictional offline plan only; no migration performed or authorized",
+  "decision": "HOLD",
+  "summary": {
+    "groups_total": 4,
+    "groups_proposed": 0,
+    "groups_held": 4,
+    "accounts_total": 7,
+    "accounts_proposed": 0,
+    "accounts_held": 7,
+    "waves": 0
+  },
+  "waves": [],
+  "groups": [
+    {
+      "group_id": "DEMO-APP-A",
+      "account_count": 2,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "Pilot readiness incomplete",
+        "Dependency DEMO-PILOT held"
+      ]
+    },
+    {
+      "group_id": "DEMO-CRITICAL",
+      "account_count": 2,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "Pilot readiness incomplete",
+        "Dependency DEMO-APP-A held",
+        "Dependency DEMO-OPS-B held"
+      ]
+    },
+    {
+      "group_id": "DEMO-OPS-B",
+      "account_count": 1,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "Pilot readiness incomplete",
+        "Dependency DEMO-PILOT held"
+      ]
+    },
+    {
+      "group_id": "DEMO-PILOT",
+      "account_count": 2,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "DEMO-ACCOUNT-02: safe_policy_review FAIL"
+      ]
+    }
+  ]
+}

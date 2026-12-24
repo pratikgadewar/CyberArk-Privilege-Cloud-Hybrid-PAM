@@ -1,0 +1,2 @@
+account_id,group_id,zone,connector_id,platform_review,safe_policy_review,owner_approval,dependency_review,validation_plan
+DEMO-ACCOUNT-01,DEMO-PILOT,DEMO-ZONE-A,DEMO-CONNECTOR-A,PENDING,PENDING,PENDING,PENDING,PENDING

@@ -1,0 +1,6 @@
+test_id,workflow,positive_check,negative_check,owner,status,evidence_id
+DEMO-V01,Identity,Authorized sign-in,Unassigned identity denied,,PENDING,
+DEMO-V02,Safe access,Authorized account visibility,Unauthorized access denied,,PENDING,
+DEMO-V03,Password workflow,Approved test operation,Expected failure handling,,PENDING,
+DEMO-V04,Session workflow,Controlled session and audit,Unauthorized session denied,,PENDING,
+DEMO-V05,Continuity,Approved reconciliation outcome,Unresolved mismatch held,,PENDING,

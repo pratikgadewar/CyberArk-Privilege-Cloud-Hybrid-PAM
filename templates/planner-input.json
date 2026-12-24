@@ -1,0 +1,164 @@
+{
+  "scenario_id": "DEMO-TEMPLATE",
+  "max_accounts_per_wave": 3,
+  "tenant_review": "PENDING",
+  "identity_review": "PENDING",
+  "audit_review": "PENDING",
+  "connectors": [
+    {
+      "connector_id": "DEMO-CONNECTOR-A",
+      "zone": "DEMO-ZONE-A",
+      "capabilities": [
+        "ROTATION",
+        "SESSION"
+      ],
+      "connectivity_review": "PENDING"
+    },
+    {
+      "connector_id": "DEMO-CONNECTOR-B",
+      "zone": "DEMO-ZONE-B",
+      "capabilities": [
+        "ROTATION",
+        "SESSION"
+      ],
+      "connectivity_review": "PENDING"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "DEMO-PILOT",
+      "criticality": "LOW",
+      "pilot": true,
+      "depends_on": [],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-01",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-02",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-APP-A",
+      "criticality": "LOW",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-PILOT"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-03",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-04",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-OPS-B",
+      "criticality": "LOW",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-PILOT"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-05",
+          "connector_id": "DEMO-CONNECTOR-B",
+          "zone": "DEMO-ZONE-B",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-CRITICAL",
+      "criticality": "HIGH",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-APP-A",
+        "DEMO-OPS-B"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-06",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-07",
+          "connector_id": "DEMO-CONNECTOR-B",
+          "zone": "DEMO-ZONE-B",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PENDING",
+          "platform_review": "PENDING",
+          "safe_policy_review": "PENDING",
+          "dependency_review": "PENDING",
+          "validation_plan": "PENDING"
+        }
+      ]
+    }
+  ]
+}

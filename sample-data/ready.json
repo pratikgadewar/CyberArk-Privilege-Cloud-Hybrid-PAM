@@ -1,0 +1,164 @@
+{
+  "scenario_id": "DEMO-READY",
+  "max_accounts_per_wave": 3,
+  "tenant_review": "PASS",
+  "identity_review": "PASS",
+  "audit_review": "PASS",
+  "connectors": [
+    {
+      "connector_id": "DEMO-CONNECTOR-A",
+      "zone": "DEMO-ZONE-A",
+      "capabilities": [
+        "ROTATION",
+        "SESSION"
+      ],
+      "connectivity_review": "PASS"
+    },
+    {
+      "connector_id": "DEMO-CONNECTOR-B",
+      "zone": "DEMO-ZONE-B",
+      "capabilities": [
+        "ROTATION",
+        "SESSION"
+      ],
+      "connectivity_review": "PASS"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "DEMO-PILOT",
+      "criticality": "LOW",
+      "pilot": true,
+      "depends_on": [],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-01",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-02",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-APP-A",
+      "criticality": "LOW",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-PILOT"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-03",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-04",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-OPS-B",
+      "criticality": "LOW",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-PILOT"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-05",
+          "connector_id": "DEMO-CONNECTOR-B",
+          "zone": "DEMO-ZONE-B",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        }
+      ]
+    },
+    {
+      "group_id": "DEMO-CRITICAL",
+      "criticality": "HIGH",
+      "pilot": false,
+      "depends_on": [
+        "DEMO-APP-A",
+        "DEMO-OPS-B"
+      ],
+      "accounts": [
+        {
+          "account_id": "DEMO-ACCOUNT-06",
+          "connector_id": "DEMO-CONNECTOR-A",
+          "zone": "DEMO-ZONE-A",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        },
+        {
+          "account_id": "DEMO-ACCOUNT-07",
+          "connector_id": "DEMO-CONNECTOR-B",
+          "zone": "DEMO-ZONE-B",
+          "required_capabilities": [
+            "ROTATION",
+            "SESSION"
+          ],
+          "owner_approval": "PASS",
+          "platform_review": "PASS",
+          "safe_policy_review": "PASS",
+          "dependency_review": "PASS",
+          "validation_plan": "PASS"
+        }
+      ]
+    }
+  ]
+}

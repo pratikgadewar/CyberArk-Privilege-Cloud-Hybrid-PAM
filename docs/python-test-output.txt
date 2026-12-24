@@ -1,0 +1,27 @@
+test_capacity (test_migration.MigrationTests.test_capacity) ... ok
+test_cli (test_migration.MigrationTests.test_cli) ... ok
+test_dependency_cycle (test_migration.MigrationTests.test_dependency_cycle) ... ok
+test_dependency_strictly_earlier (test_migration.MigrationTests.test_dependency_strictly_earlier) ... ok
+test_deterministic_plan (test_migration.MigrationTests.test_deterministic_plan) ... ok
+test_duplicate_account (test_migration.MigrationTests.test_duplicate_account) ... ok
+test_duplicate_connector (test_migration.MigrationTests.test_duplicate_connector) ... ok
+test_duplicate_json_key (test_migration.MigrationTests.test_duplicate_json_key) ... ok
+test_global_identity_hold (test_migration.MigrationTests.test_global_identity_hold) ... ok
+test_group_atomicity (test_migration.MigrationTests.test_group_atomicity) ... ok
+test_invalid_status (test_migration.MigrationTests.test_invalid_status) ... ok
+test_missing_capability (test_migration.MigrationTests.test_missing_capability) ... ok
+test_nonfictional_identifier (test_migration.MigrationTests.test_nonfictional_identifier) ... ok
+test_oversized_atomic_group (test_migration.MigrationTests.test_oversized_atomic_group) ... ok
+test_partial_hold (test_migration.MigrationTests.test_partial_hold) ... ok
+test_pilot_criticality_rejected (test_migration.MigrationTests.test_pilot_criticality_rejected) ... ok
+test_pilot_hold (test_migration.MigrationTests.test_pilot_hold) ... ok
+test_ready (test_migration.MigrationTests.test_ready) ... ok
+test_secret_field_rejected (test_migration.MigrationTests.test_secret_field_rejected) ... ok
+test_unknown_connector (test_migration.MigrationTests.test_unknown_connector) ... ok
+test_unknown_dependency (test_migration.MigrationTests.test_unknown_dependency) ... ok
+test_zone_mismatch (test_migration.MigrationTests.test_zone_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.197s
+
+OK

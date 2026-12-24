@@ -1,0 +1,63 @@
+{
+  "scenario_id": "DEMO-PARTIAL-HOLD",
+  "scope": "Fictional offline plan only; no migration performed or authorized",
+  "decision": "HOLD",
+  "summary": {
+    "groups_total": 4,
+    "groups_proposed": 1,
+    "groups_held": 3,
+    "accounts_total": 7,
+    "accounts_proposed": 2,
+    "accounts_held": 5,
+    "waves": 1
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "phase": "PILOT",
+      "groups": [
+        "DEMO-PILOT"
+      ],
+      "account_count": 2,
+      "condition": "Human approval and validation of all prior waves required"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "DEMO-APP-A",
+      "account_count": 2,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "DEMO-ACCOUNT-03: owner_approval PENDING"
+      ]
+    },
+    {
+      "group_id": "DEMO-CRITICAL",
+      "account_count": 2,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "DEMO-ACCOUNT-07: connector review PENDING",
+        "Dependency DEMO-APP-A held",
+        "Dependency DEMO-OPS-B held"
+      ]
+    },
+    {
+      "group_id": "DEMO-OPS-B",
+      "account_count": 1,
+      "decision": "HOLD",
+      "wave": null,
+      "reasons": [
+        "DEMO-ACCOUNT-05: connector review PENDING"
+      ]
+    },
+    {
+      "group_id": "DEMO-PILOT",
+      "account_count": 2,
+      "decision": "PROPOSED",
+      "wave": 1,
+      "reasons": []
+    }
+  ]
+}

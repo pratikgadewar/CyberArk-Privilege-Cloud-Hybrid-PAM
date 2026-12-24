@@ -1,0 +1,3 @@
+identity_group,role,requested_scope,least_privilege_review,mfa_review,revocation_test,owner,evidence_id
+DEMO-OPERATOR,Operator,,PENDING,PENDING,PENDING,,
+DEMO-AUDITOR,Auditor,,PENDING,PENDING,PENDING,,

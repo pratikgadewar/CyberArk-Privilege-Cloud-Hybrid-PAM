@@ -1,0 +1,74 @@
+{
+  "scenario_id": "DEMO-READY",
+  "scope": "Fictional offline plan only; no migration performed or authorized",
+  "decision": "REVIEW_READY",
+  "summary": {
+    "groups_total": 4,
+    "groups_proposed": 4,
+    "groups_held": 0,
+    "accounts_total": 7,
+    "accounts_proposed": 7,
+    "accounts_held": 0,
+    "waves": 3
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "phase": "PILOT",
+      "groups": [
+        "DEMO-PILOT"
+      ],
+      "account_count": 2,
+      "condition": "Human approval and validation of all prior waves required"
+    },
+    {
+      "wave": 2,
+      "phase": "FOLLOW_UP",
+      "groups": [
+        "DEMO-APP-A",
+        "DEMO-OPS-B"
+      ],
+      "account_count": 3,
+      "condition": "Human approval and validation of all prior waves required"
+    },
+    {
+      "wave": 3,
+      "phase": "FOLLOW_UP",
+      "groups": [
+        "DEMO-CRITICAL"
+      ],
+      "account_count": 2,
+      "condition": "Human approval and validation of all prior waves required"
+    }
+  ],
+  "groups": [
+    {
+      "group_id": "DEMO-APP-A",
+      "account_count": 2,
+      "decision": "PROPOSED",
+      "wave": 2,
+      "reasons": []
+    },
+    {
+      "group_id": "DEMO-CRITICAL",
+      "account_count": 2,
+      "decision": "PROPOSED",
+      "wave": 3,
+      "reasons": []
+    },
+    {
+      "group_id": "DEMO-OPS-B",
+      "account_count": 1,
+      "decision": "PROPOSED",
+      "wave": 2,
+      "reasons": []
+    },
+    {
+      "group_id": "DEMO-PILOT",
+      "account_count": 2,
+      "decision": "PROPOSED",
+      "wave": 1,
+      "reasons": []
+    }
+  ]
+}
