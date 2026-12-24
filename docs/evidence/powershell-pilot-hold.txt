@@ -1,0 +1,11 @@
+Scenario: DEMO-PILOT-HOLD
+
+[32;1mgroup_id     [0m[32;1m account_count[0m[32;1m decision[0m[32;1m wave[0m[32;1m reasons[0m
+[32;1m--------     [0m [32;1m-------------[0m [32;1m--------[0m [32;1m----[0m [32;1m-------[0m
+DEMO-APP-A                2 HOLD          Pilot readiness incomplete; Dependency DEMO-PILOT held
+DEMO-CRITICAL             2 HOLD          Pilot readiness incomplete; Dependency DEMO-APP-A held; Dependency DEMO-OPS-B held
+DEMO-OPS-B                1 HOLD          Pilot readiness incomplete; Dependency DEMO-PILOT held
+DEMO-PILOT                2 HOLD          DEMO-ACCOUNT-02: safe_policy_review FAIL
+
+Decision: HOLD | Proposed groups=0 Held groups=4 Proposed accounts=0 Held accounts=7 Waves=0
+Fictional offline plan only; no migration performed or authorized

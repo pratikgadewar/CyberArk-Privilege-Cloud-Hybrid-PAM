@@ -1,0 +1,18 @@
+Scenario: DEMO-READY
+
+[32;1mwave[0m[32;1m phase    [0m[32;1m account_count[0m[32;1m groups[0m
+[32;1m----[0m [32;1m-----    [0m [32;1m-------------[0m [32;1m------[0m
+   1 PILOT                 2 DEMO-PILOT
+   2 FOLLOW_UP             3 DEMO-APP-A, DEMO-OPS-B
+   3 FOLLOW_UP             2 DEMO-CRITICAL
+
+
+[32;1mgroup_id     [0m[32;1m account_count[0m[32;1m decision[0m[32;1m wave[0m[32;1m reasons[0m
+[32;1m--------     [0m [32;1m-------------[0m [32;1m--------[0m [32;1m----[0m [32;1m-------[0m
+DEMO-APP-A                2 PROPOSED    2 
+DEMO-CRITICAL             2 PROPOSED    3 
+DEMO-OPS-B                1 PROPOSED    2 
+DEMO-PILOT                2 PROPOSED    1 
+
+Decision: REVIEW_READY | Proposed groups=4 Held groups=0 Proposed accounts=7 Held accounts=0 Waves=3
+Fictional offline plan only; no migration performed or authorized
